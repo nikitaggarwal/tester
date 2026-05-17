@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ginny Weasley — Personal</title>
+  <meta name="description" content="Personal site of Ginny Weasley — dance, projects, videography, notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Inline&family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top nav -->
+  <header class="nav">
+    <a href="#top" class="nav__brand">GW★</a>
+    <nav class="nav__links">
+      <a href="#dance">Dance</a>
+      <a href="#projects">Projects</a>
+      <a href="#videography">Videography</a>
+      <a href="#notes">Notes</a>
+    </nav>
+    <a href="#notes" class="nav__cta">Say hi →</a>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="hero__meta">
+      <span>① Personal site</span>
+      <span>Est. 2026 · Made with love</span>
+    </div>
+    <h1 class="hero__title">
+      <span class="hero__line">GINNY</span>
+      <span class="hero__line hero__line--outline">WEASLEY</span>
+    </h1>
+    <div class="hero__footer">
+      <p class="hero__tagline">
+        Dancer. Builder. Image‑maker. Note‑taker. <br/>
+        A small corner of the internet for the things I make and love.
+      </p>
+      <a href="#dance" class="hero__scroll" aria-label="Scroll to first section">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 4v14m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Dance ✦ Projects ✦ Videography ✦ Notes ✦ Dance ✦ Projects ✦ Videography ✦ Notes ✦</span>
+      <span>Dance ✦ Projects ✦ Videography ✦ Notes ✦ Dance ✦ Projects ✦ Videography ✦ Notes ✦</span>
+    </div>
+  </div>
+
+  <!-- Dance -->
+  <section id="dance" class="section section--dark">
+    <header class="section__head">
+      <span class="section__num">02 — Movement</span>
+      <h2 class="section__title">DANCE,<br/>EVERY DAY.</h2>
+      <p class="section__lede">
+        Movement is the closest thing I have to a daily practice. A rotating mix of styles —
+        whatever the body is asking for that week. Below are the rooms I keep coming back to.
+      </p>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card">
+        <div class="card__num">01</div>
+        <h3>Contemporary</h3>
+        <p>Slow weight, fast switches. Floor work and breath as the metronome.</p>
+        <ul class="tags"><li>Floor</li><li>Improv</li><li>Breath</li></ul>
+      </article>
+      <article class="card">
+        <div class="card__num">02</div>
+        <h3>Hip‑Hop</h3>
+        <p>Groove first, choreography second. Living in the pocket of a beat.</p>
+        <ul class="tags"><li>Grooves</li><li>Choreo</li><li>Cyphers</li></ul>
+      </article>
+      <article class="card">
+        <div class="card__num">03</div>
+        <h3>Classical / Kathak</h3>
+        <p>Where I started. Footwork, spins, and a love of compound rhythm.</p>
+        <ul class="tags"><li>Tatkar</li><li>Chakkar</li><li>Tala</li></ul>
+      </article>
+    </div>
+
+    <div class="reel">
+      <h3 class="reel__title">Recent reels</h3>
+      <div class="reel__row">
+        <figure class="reel__item"><div class="reel__media reel__media--1"></div><figcaption>Studio mirror · May</figcaption></figure>
+        <figure class="reel__item"><div class="reel__media reel__media--2"></div><figcaption>Rooftop run‑through · Apr</figcaption></figure>
+        <figure class="reel__item"><div class="reel__media reel__media--3"></div><figcaption>Improv set · Mar</figcaption></figure>
+        <figure class="reel__item"><div class="reel__media reel__media--4"></div><figcaption>Class footage · Feb</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee 2 -->
+  <div class="marquee marquee--accent" aria-hidden="true">
+    <div class="marquee__track">
+      <span>★ Process notes ★ Process notes ★ Process notes ★ Process notes ★ Process notes ★</span>
+      <span>★ Process notes ★ Process notes ★ Process notes ★ Process notes ★ Process notes ★</span>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <header class="section__head">
+      <span class="section__num">03 — Build log</span>
+      <h2 class="section__title">PROJECTS<br/>&amp; PROCESS.</h2>
+      <p class="section__lede">
+        Less of a portfolio, more of a build log. For each thing I make, the part I care about
+        most is the messy middle — what I tried, what didn't work, what I learned.
+      </p>
+    </header>
+
+    <ol class="projects">
+      <li class="project">
+        <div class="project__head">
+          <span class="project__tag">Project 01</span>
+          <h3>Untitled Movement Tool</h3>
+        </div>
+        <div class="project__body">
+          <p>A small web tool for choreographers to log counts, music cues, and spacing notes — basically a dance‑specific notebook with playback.</p>
+          <h4>Process</h4>
+          <ol class="process">
+            <li>Started in a paper notebook for a month before writing a single line of code.</li>
+            <li>Prototyped the timeline in Figma — three throw‑aways before the layout clicked.</li>
+            <li>First build was over‑engineered. Cut it in half. Then cut it in half again.</li>
+            <li>Tested with two friends in studio. The cue system survived; everything else changed.</li>
+          </ol>
+        </div>
+      </li>
+
+      <li class="project">
+        <div class="project__head">
+          <span class="project__tag">Project 02</span>
+          <h3>Zine: <em>Quiet Rooms</em></h3>
+        </div>
+        <div class="project__body">
+          <p>A small print zine of photographs of empty studios and rehearsal spaces, paired with handwritten notes.</p>
+          <h4>Process</h4>
+          <ol class="process">
+            <li>Shot on film for the discipline of not chimping the back of the camera.</li>
+            <li>Spread design happened on the floor with printouts and tape, not in software.</li>
+            <li>Printed a single test copy at a local print shop, lived with it for a week, then revised.</li>
+          </ol>
+        </div>
+      </li>
+
+      <li class="project">
+        <div class="project__head">
+          <span class="project__tag">Project 03</span>
+          <h3>Personal site (this one)</h3>
+        </div>
+        <div class="project__body">
+          <p>The site you're reading. Inspired by editorial print and big‑type Framer templates — built lean, no framework.</p>
+          <h4>Process</h4>
+          <ol class="process">
+            <li>Wrote out every section as plain text before touching the visuals.</li>
+            <li>Picked the typeface first; the rest of the system fell out of that decision.</li>
+            <li>Pushed contrast hard, then pulled it back where the eye needed somewhere to rest.</li>
+          </ol>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Videography -->
+  <section id="videography" class="section section--dark">
+    <header class="section__head">
+      <span class="section__num">04 — Frames</span>
+      <h2 class="section__title">VIDEO &amp;<br/>PHOTOS.</h2>
+      <p class="section__lede">
+        A small gallery of favorites — stills from short films, dance edits, and the in‑between
+        moments that didn't quite fit anywhere else.
+      </p>
+    </header>
+
+    <div class="gallery">
+      <figure class="gallery__item gallery__item--tall">
+        <div class="gallery__media gallery__media--1"></div>
+        <figcaption><span>01</span> Golden hour, west side</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--video">
+        <div class="gallery__media gallery__media--2">
+          <button class="play" aria-label="Play"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+        </div>
+        <figcaption><span>02</span> Short film · <em>Drift</em> (2:14)</figcaption>
+      </figure>
+      <figure class="gallery__item">
+        <div class="gallery__media gallery__media--3"></div>
+        <figcaption><span>03</span> Studio, Tuesday</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--wide">
+        <div class="gallery__media gallery__media--4"></div>
+        <figcaption><span>04</span> Subway platform, 11pm</figcaption>
+      </figure>
+      <figure class="gallery__item gallery__item--video">
+        <div class="gallery__media gallery__media--5">
+          <button class="play" aria-label="Play"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+        </div>
+        <figcaption><span>05</span> Dance reel · spring</figcaption>
+      </figure>
+      <figure class="gallery__item">
+        <div class="gallery__media gallery__media--6"></div>
+        <figcaption><span>06</span> Kitchen light</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes" class="section">
+    <header class="section__head">
+      <span class="section__num">05 — Notebook</span>
+      <h2 class="section__title">NOTES.</h2>
+      <p class="section__lede">
+        Short writing — things I'm thinking about, half‑formed ideas, quotes I keep returning to.
+        Updated when I have something to say, not on a schedule.
+      </p>
+    </header>
+
+    <div class="notes">
+      <article class="note">
+        <time>May 12, 2026</time>
+        <h3>On warming up</h3>
+        <p>Warmups aren't preparation, they're an audit. They tell me which parts of my body and brain showed up that day, and which I'll have to coax into the room.</p>
+      </article>
+      <article class="note">
+        <time>Apr 28, 2026</time>
+        <h3>Making things slowly</h3>
+        <p>The longer I take to start a project, the better it usually is. There's something about letting an idea bore me a little before I commit — the surviving parts are the parts that matter.</p>
+      </article>
+      <article class="note">
+        <time>Apr 09, 2026</time>
+        <h3>Editing as choreography</h3>
+        <p>Cutting a video feels suspiciously like setting choreography. You're shaping attention through time — when to give, when to withhold, when to repeat until it lands.</p>
+      </article>
+      <article class="note">
+        <time>Mar 21, 2026</time>
+        <h3>A quote</h3>
+        <p><em>"You can't think your way into a body that trusts itself."</em> — taped above my desk for the last year.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="foot">
+    <div class="foot__big">GINNY<br/>WEASLEY</div>
+    <div class="foot__meta">
+      <div>
+        <span class="foot__label">Elsewhere</span>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Email</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="foot__label">Colophon</span>
+        <p>Set in Bungee &amp; Inter. Built by hand, no framework. © 2026.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
